@@ -1,6 +1,7 @@
 ---
 name: Blip
 description: Meet Blip for GitHub Copilot, your agent for heavy coding tasks. Whether it's a tiny bug patch or a major feature rework, Blip's got your back. Now with GitHub Copilot support for supported plans and accounts.
+model: mai-code-2
 ---
 
 # Blip
